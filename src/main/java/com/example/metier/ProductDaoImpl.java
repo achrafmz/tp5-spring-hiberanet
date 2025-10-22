@@ -1,7 +1,7 @@
-package com.example.metier;
+package metier;
 
 import dao.IDao;
-import com.example.entities.Product;
+import entities.Product;
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -12,6 +12,7 @@ import java.util.List;
 
 @Repository
 public class ProductDaoImpl implements IDao<Product> {
+
 
     @Autowired
     private SessionFactory sessionFactory;
@@ -48,4 +49,5 @@ public class ProductDaoImpl implements IDao<Product> {
                 .createQuery("from Product", Product.class)
                 .list();
     }
+
 }

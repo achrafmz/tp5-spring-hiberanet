@@ -1,7 +1,7 @@
-package com.example;
+package org.example;
 
 import dao.IDao;
-import com.example.entities.Product;
+import entities.Product;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 import util.HibernateConfig;

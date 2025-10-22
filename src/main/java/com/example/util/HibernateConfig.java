@@ -13,7 +13,7 @@ import org.springframework.jdbc.datasource.DriverManagerDataSource;
 import java.util.Properties;
 
 @Configuration
-@ComponentScan(basePackages = {"com.example.dao", "com.example.entities", "com.example.metier"})
+@ComponentScan(basePackages = {"dao", "entities", "metier"})
 @EnableTransactionManagement
 @PropertySource("classpath:application.properties")
 public class HibernateConfig {
